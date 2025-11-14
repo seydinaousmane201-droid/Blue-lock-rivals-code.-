@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Codes - Blue Lock Rivals</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Codes - Blue Lock Rivals</h1>
+    <p class="subtitle">Les derniers codes du jeu — copie facilement et profite !</p>
+  </header>
+
+  <main>
+    <section id="codes-section">
+      <div class="toolbar">
+        <input id="search" placeholder="Rechercher un code (ex: FREE100)" />
+        <button id="refresh">Réinitialiser filtre</button>
+      </div>
+
+      <ul id="codes-list" aria-live="polite"></ul>
+    </section>
+
+    <aside id="admin">
+      <h2>Admin (ajouter un code)</h2>
+      <p>Seul l'administrateur peut ajouter des codes. Mot de passe : <strong>oussou2012</strong></p>
+      <input id="admin-password" type="password" placeholder="Mot de passe admin" />
+      <input id="new-code" placeholder="Code (ex: BLUE50)" />
+      <input id="new-desc" placeholder="Description (ex: 50 gems)" />
+      <button id="add-code">Ajouter le code</button>
+      <hr>
+      <button id="export-btn">Exporter les codes (JSON)</button>
+      <button id="import-btn">Importer JSON</button>
+      <input id="import-file" type="file" accept=".json" style="display:none" />
+    </aside>
+  </main>
+
+  <footer>
+    <p>Site généré automatiquement. Héberge sur GitHub Pages pour le rendre public.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
